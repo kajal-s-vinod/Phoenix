@@ -1,0 +1,10 @@
+__pycache__/
+.env
+venv/
+.DS_Store
+*.pyc
+*.pyo
+*.pyd
+.db
+incident_history.json
+phoenix_project.tar.gz
